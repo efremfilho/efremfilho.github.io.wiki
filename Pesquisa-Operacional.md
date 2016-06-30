@@ -37,6 +37,9 @@ As botas do tipo A são vendidas por 80 reais/par e as botas do tipo B por 70 re
 
 Solução em [1](https://drive.google.com/open?id=0B_GxpPdQDj4pOEtLOVhaeW9zQlU) e [2](https://drive.google.com/file/d/0B_GxpPdQDj4pZ2Rwa29YanJsZGM/view?usp=sharing)
 
-
+###Exercícios
+[Básicos](http://www.explicamat.pt/explicacoesonline11ano/exerciciosprogramacaolinear/pdf/programacaolinearcompilacao.pdf)
+[Intermediários](https://www.scribd.com/doc/53103327/Lista-de-Exercicios-de-Pesquisa-Operacional-Com-Respostas)
+[Quase avançado](https://drive.google.com/open?id=0B_GxpPdQDj4pSDdseHotb015cXc)
 ##[Referências](https://docs.google.com/spreadsheets/d/1jRQvkDTj0rczUgRISFTiGZnj6xWZUY4JLyuO92_YGUI/edit#gid=1923839441)
 
