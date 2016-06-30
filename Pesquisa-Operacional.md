@@ -11,7 +11,9 @@ Eu não estou nem ai e para mim: **resolução de problemas com modelos matemát
 
 ## Origem
 [História na Wikipédia (em inglês)](https://en.wikipedia.org/wiki/Operations_research#History)
-Começou na inglaterra com as guerras mundiais (principalmente na segunda guerra mundial e nas figuras de Rowe e  Patrick Blackett (later Lord Blackett OM PRS), Cecil Gordon, Solly Zuckerman, (later Baron Zuckerman OM, KCB, FRS), C. H. Waddington, Owen Wansbrough-Jones, Frank Yates, Jacob Bronowski and Freeman Dyson) e foi usado para matar muita gente (escolher tipos de embarcações, rotas, localização de bombas, etc) :(. 
-Nos EUA começou com Dantzig e foi importante para o projeto Manhattan
+Começou na inglaterra com as guerras mundiais (principalmente na segunda guerra mundial e nas figuras de Rowe e  Patrick Blackett (later Lord Blackett OM PRS), Cecil Gordon, Solly Zuckerman, (later Baron Zuckerman OM, KCB, FRS), C. H. Waddington, Owen Wansbrough-Jones, Frank Yates, Jacob Bronowski and Freeman Dyson) e foi usado para matar muita gente (escolher tipos de embarcações, rotas, localização de bombas, etc) :(. Nos EUA começou com Dantzig e foi importante -argumentavelmente - para o Projeto Manhattan.
+
+O pós-guerra deixou várias pessoas capacitadas em resolver problemas com a matemática, os computadores começavam a surgir e estes profissionais foram absorvido pelas industrias, principalmente para problemas de chão de fábrica.
+
 ##[Referências](https://docs.google.com/spreadsheets/d/1jRQvkDTj0rczUgRISFTiGZnj6xWZUY4JLyuO92_YGUI/edit#gid=1923839441)
 
