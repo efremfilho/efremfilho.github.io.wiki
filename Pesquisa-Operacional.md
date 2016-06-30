@@ -34,6 +34,7 @@ Uma empresa de calçados produz botas do tipo A e do tipo B. Todas as botas pass
 * Cada par de bosta do tipo B demora 2 horaa no processo de acabamento e 2 horas no controle de qualidade. 
 
 As botas do tipo A são vendidas por 80 reais/par e as botas do tipo B por 70 reais/par. Supondo que é vendida toda a produção, quantos pares de botas do tipo A e do tipo B devem ser produzidos por semana para a empresa obter rendimento máximo?
-![Solução](https://drive.google.com/file/d/0B_GxpPdQDj4pZ2Rwa29YanJsZGM/view?usp=sharing)
+
+[Solução](https://drive.google.com/file/d/0B_GxpPdQDj4pZ2Rwa29YanJsZGM/view?usp=sharing)
 ##[Referências](https://docs.google.com/spreadsheets/d/1jRQvkDTj0rczUgRISFTiGZnj6xWZUY4JLyuO92_YGUI/edit#gid=1923839441)
 
