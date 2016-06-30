@@ -28,10 +28,10 @@ O pós-guerra deixou várias pessoas capacitadas em resolver problemas com a mat
 ###O que é?
 
 ###[Exemplo](https://www.youtube.com/watch?v=H5KYdQu5u8Q)
-Uma empresa de calçados produz botas do tipo A e do tipo B. Todas as botas passam pleo controle de qualidade após o processo de acabamento.O departamento de acabamento tem capacidade para 80 horas/semana e no controle de qualidade estão disponíveis 120 horas/semana.
+Uma empresa de calçados produz botas do tipo A e do tipo B. Todas as botas passam pelo controle de qualidade após o processo de acabamento. O departamento de acabamento tem capacidade para 80 horas/semana e no controle de qualidade estão disponíveis 120 horas/semana.
 
 * Cada par de bosta do tipo A demora 1 hora no processo de acabamento e 3 horas no controle de qualidade. 
-* Cada par de bosta do tipo B demora 2 horaa no processo de acabamento e 2 horas no controle de qualidade. 
+* Cada par de bosta do tipo B demora 2 hora no processo de acabamento e 2 horas no controle de qualidade. 
 
 As botas do tipo A são vendidas por 80 reais/par e as botas do tipo B por 70 reais/par. Supondo que é vendida toda a produção, quantos pares de botas do tipo A e do tipo B devem ser produzidos por semana para a empresa obter rendimento máximo?
 
