@@ -10,6 +10,8 @@ Eu não estou nem ai e para mim: **resolução de problemas com modelos matemát
 * simulation, mathematical optimization, queuing theory, Markov decision processes, economic methods, data analysis, statistics, neural networks, expert systems, decision analysis, etc.
 
 ## Origem
-
+[História na Wikipédia (em inglês)](https://en.wikipedia.org/wiki/Operations_research#History)
+Começou na inglaterra com as guerras mundiais (principalmente na segunda guerra mundial e nas figuras de Rowe e  Patrick Blackett (later Lord Blackett OM PRS), Cecil Gordon, Solly Zuckerman, (later Baron Zuckerman OM, KCB, FRS), C. H. Waddington, Owen Wansbrough-Jones, Frank Yates, Jacob Bronowski and Freeman Dyson) e foi usado para matar muita gente (escolher tipos de embarcações, rotas, localização de bombas, etc) :(. 
+Nos EUA começou com Dantzig e foi importante para o projeto Manhattan
 ##[Referências](https://docs.google.com/spreadsheets/d/1jRQvkDTj0rczUgRISFTiGZnj6xWZUY4JLyuO92_YGUI/edit#gid=1923839441)
 
