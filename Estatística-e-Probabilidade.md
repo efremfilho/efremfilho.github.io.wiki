@@ -38,6 +38,11 @@ Além destas é bom entender que existem dados discretos e contínuos e cada um 
 * Obter dados
 * Analisar e decidir
 
+## Medidas
+* Medidas de tendência central - incluem média,mediana e moda. 
+* Medidas de variabilidade - incluem desvio padrão,variância, o valor máximo e mínimo, obliquidade e curtose.
+
 # Referências
 \[1\] [Fundamentos Estatísticos e Distribuição de Probabilidades](https://www.youtube.com/playlist?list=PLxI8Can9yAHfGeWW2TS_o4bAueT_ySiqG)
-\[2\] [Inferência estatística](https://pt.khanacademy.org/math/probability/statistics-inferential)
+\[2\] [Estatística Descritiva](https://pt.wikipedia.org/wiki/Estat%C3%ADstica_descritiva)
+\[3\] [Inferência estatística](https://pt.khanacademy.org/math/probability/statistics-inferential)
