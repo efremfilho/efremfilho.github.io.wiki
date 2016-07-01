@@ -17,6 +17,8 @@ Além da Estatística, existe a **Probabilidade** que trata de aleatoriedade e d
 * Amostra - subconjunto de indivídos que usaremos para as análises (Amostragem - se as estatísticas são sobre a amostra).
 * Parâmetro - Variáveis que iremos trabalhar.
 * Estatística - valor para o parâmetro.
+* Tabelas - organização dos dados usados em forma tabular.
+* Séries - Dados organizados respeitando, de forma tabular, e que respeitem uma ordem (pro exemplo, tempo).
 
 Além destas é bom entender que existem dados discretos e contínuos e cada um tem a sua próprio forma de realizar cálculos. Muitas vezes simplificamos os contínuos para discreto para podermos usar das análises discretas. 
 
@@ -41,6 +43,10 @@ Além destas é bom entender que existem dados discretos e contínuos e cada um 
 ## Medidas
 * Medidas de tendência central - incluem média,mediana e moda. 
 * Medidas de variabilidade - incluem desvio padrão,variância, o valor máximo e mínimo, obliquidade e curtose.
+
+# Probabilidade
+
+> [Probabilidade de frequência ou probabilidade aleatória](https://pt.wikipedia.org/wiki/Probabilidade#Conceitos_de_probabilidade), que representa uma série de eventos futuros cuja ocorrência é definida por alguns fenômenos físicos aleatórios. Este conceito pode ser dividido em fenômenos físicos que são previsíveis através de informação suficiente e fenômenos que são essencialmente imprevisíveis. Um exemplo para o primeiro tipo é uma roleta, e um exemplo para o segundo tipo é um decaimento radioativo.
 
 # Referências
 \[1\] [Fundamentos Estatísticos e Distribuição de Probabilidades](https://www.youtube.com/playlist?list=PLxI8Can9yAHfGeWW2TS_o4bAueT_ySiqG)
