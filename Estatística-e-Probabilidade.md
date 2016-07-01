@@ -57,7 +57,29 @@ Para se ter um problema de probabilidade, precisa-se saber que:
 * O resultado não :)
 * O experimento pode ser repetido.
 * Há uma regularidade (padrão), apesar de ser um [**experimento aleatório**](https://pt.wikipedia.org/wiki/Experimento_aleat%C3%B3rio)
+
+Os conceitos básicos:
+* Espaço amostral (S)
+* Evento (E)
+* Probabilidade (P(E))
+* Evento complementar (Ē)
+
+Algumas características dos eventos que vale ressaltar:
+* Eventos equiprováveis - todos os eventos possuem a mesma probabilidade de acontece.
+* Eventos mutuamente excludentes - Se um ocorre, o outro não ocorre.  
+* União dos Eventos - a área total dos eventos que participam da união.
+* Interseção dos eventos - a área que os dois eventos se sobrepõem.
+
+E temos alguns [axiomas](https://pt.wikipedia.org/wiki/Probabilidade_de_Axiomas)
+* P(Ø) = 0
+* P(Ω) = 1
+* P(Ē) = 1 - P(E)
+* P(E∪F) = P(E) + P(F) - P(E∩F), e para eventos mutuamente excludentes, a interseção é igual a 0.
+
 # Referências
+
 \[1\] [Fundamentos Estatísticos e Distribuição de Probabilidades](https://www.youtube.com/playlist?list=PLxI8Can9yAHfGeWW2TS_o4bAueT_ySiqG)
 \[2\] [Estatística Descritiva](https://pt.wikipedia.org/wiki/Estat%C3%ADstica_descritiva)
 \[3\] [Inferência estatística](https://pt.khanacademy.org/math/probability/statistics-inferential)
+\[4\] [Probabilidade](https://pt.wikipedia.org/wiki/Probabilidade)
+\[5\] [Axiomas](https://pt.wikipedia.org/wiki/Probabilidade_de_Axiomas)
