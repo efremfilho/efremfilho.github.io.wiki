@@ -26,7 +26,7 @@ Além destas é bom entender que existem dados discretos e contínuos e cada um 
 * Planejamento da pesquisa
 * Coleta de dados
 * Apuração dos dados
-* Apresentação dos dados
+* Apresentação dos dados (se for em [gráfico](https://drive.google.com/open?id=0B_GxpPdQDj4pOXhpNFBqTkZicG8))
 * Análise e interpretação dos dados
 
 # Referências
