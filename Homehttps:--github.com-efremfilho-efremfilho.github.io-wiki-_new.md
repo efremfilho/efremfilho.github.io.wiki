@@ -1,6 +1,6 @@
 Aglomerado de conteúdos relevantes para mim.
 
-### [Literado Digital](https://nite.ceuma.br/wiki)
+### [Literado Digital](http://nite.ceuma.br/wiki)
 
 ### [Pesquisa Operacional](https://github.com/efremfilho/efremfilho.github.io/wiki/Pesquisa-Operacional)
 
