@@ -20,7 +20,7 @@ Além da Estatística, existe a **Probabilidade** que trata de aleatoriedade e d
 
 Além destas é bom entender que existem dados discretos e contínuos e cada um tem a sua próprio forma de realizar cálculos. Muitas vezes simplificamos os contínuos para discreto para podermos usar das análises discretas. 
 
-## [Processo estatístico](https://drive.google.com/open?id=0B_GxpPdQDj4pQ1B2a245U1BMRjg)
+## [Processo estatístico](https://drive.google.com/open?id=0B_GxpPdQDj4pQ1B2a245U1BMRjg) (para Descritiva)
 
 * Definição do problema
 * Planejamento da pesquisa
@@ -29,5 +29,15 @@ Além destas é bom entender que existem dados discretos e contínuos e cada um 
 * Apresentação dos dados (se for em [gráfico](https://drive.google.com/open?id=0B_GxpPdQDj4pOXhpNFBqTkZicG8))
 * Análise e interpretação dos dados
 
+## [Processo estatístico](https://pt.khanacademy.org/math/probability/statistics-inferential) (para Inferêncial)
+
+* Selecionar a amostra
+* Determinar o(s) parâmetro(s)
+* Definir as hipóteses
+* Definir os testes de hipóteses
+* Obter dados
+* Analisar e decidir
+
 # Referências
 \[1\] [Fundamentos Estatísticos e Distribuição de Probabilidades](https://www.youtube.com/playlist?list=PLxI8Can9yAHfGeWW2TS_o4bAueT_ySiqG)
+\[2\] [Inferência estatística](https://pt.khanacademy.org/math/probability/statistics-inferential)
