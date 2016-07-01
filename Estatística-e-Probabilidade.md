@@ -76,6 +76,11 @@ E temos alguns [axiomas](https://pt.wikipedia.org/wiki/Probabilidade_de_Axiomas)
 * P(Ē) = 1 - P(E)
 * P(E∪F) = P(E) + P(F) - P(E∩F), e para eventos mutuamente excludentes, a interseção é igual a 0.
 
+#Exercícios
+
+[Estatística](http://www.est.unb.br/index.php?option=com_content&view=article&id=134%3Aexercicios-gabaritos-e-textos-estatistica&catid=21%3Adisciplinas&Itemid=53)
+[Probabilidade](http://www.solar.unifei.edu.br/pdf/pre401-mmo01/GAB_L05_PRE401-MMO-01.pdf)
+
 # Referências
 
 \[1\] [Fundamentos Estatísticos e Distribuição de Probabilidades](https://www.youtube.com/playlist?list=PLxI8Can9yAHfGeWW2TS_o4bAueT_ySiqG)
