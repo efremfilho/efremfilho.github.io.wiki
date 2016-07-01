@@ -79,7 +79,11 @@ E temos alguns [axiomas](https://pt.wikipedia.org/wiki/Probabilidade_de_Axiomas)
 # Referências
 
 \[1\] [Fundamentos Estatísticos e Distribuição de Probabilidades](https://www.youtube.com/playlist?list=PLxI8Can9yAHfGeWW2TS_o4bAueT_ySiqG)
+
 \[2\] [Estatística Descritiva](https://pt.wikipedia.org/wiki/Estat%C3%ADstica_descritiva)
+
 \[3\] [Inferência estatística](https://pt.khanacademy.org/math/probability/statistics-inferential)
+
 \[4\] [Probabilidade](https://pt.wikipedia.org/wiki/Probabilidade)
+
 \[5\] [Axiomas](https://pt.wikipedia.org/wiki/Probabilidade_de_Axiomas)
