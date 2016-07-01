@@ -46,8 +46,17 @@ Além destas é bom entender que existem dados discretos e contínuos e cada um 
 
 # Probabilidade
 
+## Definição
+
 > [Probabilidade de frequência ou probabilidade aleatória](https://pt.wikipedia.org/wiki/Probabilidade#Conceitos_de_probabilidade), que representa uma série de eventos futuros cuja ocorrência é definida por alguns fenômenos físicos aleatórios. Este conceito pode ser dividido em fenômenos físicos que são previsíveis através de informação suficiente e fenômenos que são essencialmente imprevisíveis. Um exemplo para o primeiro tipo é uma roleta, e um exemplo para o segundo tipo é um decaimento radioativo.
 
+## Conceitos
+
+Para se ter um problema de probabilidade, precisa-se saber que:
+* Os possíveis resultados são conhecidos.
+* O resultado não :)
+* O experimento pode ser repetido.
+* Há uma regularidade (padrão), apesar de ser um [**experimento aleatório**](https://pt.wikipedia.org/wiki/Experimento_aleat%C3%B3rio)
 # Referências
 \[1\] [Fundamentos Estatísticos e Distribuição de Probabilidades](https://www.youtube.com/playlist?list=PLxI8Can9yAHfGeWW2TS_o4bAueT_ySiqG)
 \[2\] [Estatística Descritiva](https://pt.wikipedia.org/wiki/Estat%C3%ADstica_descritiva)
