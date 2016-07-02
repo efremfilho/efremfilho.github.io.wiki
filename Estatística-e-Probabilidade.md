@@ -78,9 +78,9 @@ E temos alguns [axiomas](https://pt.wikipedia.org/wiki/Probabilidade_de_Axiomas)
 
 #Exercícios
 
-[Estatística](http://www.est.unb.br/index.php?option=com_content&view=article&id=134%3Aexercicios-gabaritos-e-textos-estatistica&catid=21%3Adisciplinas&Itemid=53)
+[Estatística](http://www.est.unb.br/index.php?option=com_content&view=article&id=134%3Aexercicios-gabaritos-e-textos-estatistica&catid=21%3Adisciplinas&Itemid=53) (até a lista 4 e na 4 têm exercícios de probabilidade).
 
-[Probabilidade](http://www.solar.unifei.edu.br/pdf/pre401-mmo01/GAB_L05_PRE401-MMO-01.pdf) e [arquivos complementares](http://www.solar.unifei.edu.br/pre401-mmo01_2011.html) (lista 5)
+[Probabilidade](http://www.solar.unifei.edu.br/pdf/pre401-mmo01/GAB_L05_PRE401-MMO-01.pdf) e [arquivos complementares](http://www.solar.unifei.edu.br/pre401-mmo01_2011.html) (lista 5).
 
 # Referências
 
