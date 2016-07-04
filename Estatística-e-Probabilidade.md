@@ -76,11 +76,33 @@ E temos alguns [axiomas](https://pt.wikipedia.org/wiki/Probabilidade_de_Axiomas)
 * P(Ē) = 1 - P(E)
 * P(E∪F) = P(E) + P(F) - P(E∩F), e para eventos mutuamente excludentes, a interseção é igual a 0.
 
+## Teoria da contagem
+
+As vezes, em sistemas mais complexos,é difícil contar as possibilidades de resultados "no braço" e temos que usar de artifícios da [teoria da contagem](http://www.infoescola.com/matematica/principio-fundamental-da-contagem/). Os que vale ressaltar - e podem ser encontrados [aqui](http://www.infoescola.com/matematica/analise-combinatoria/):
+
+* Combinação - Não importa a ordem, mas a quantidade de elementos e as possíveis combinações. Exemplo, 10 pessoas para 3 vagas -> 10!/(3!(10-3)!).
+
+*Arranjo - Importa a ordem, a quantidade de elementos e as possíveis combinações. Exemplo, 10 pessoas para três cargos: presidente, vice-presidente e secretário geral -> 10!/(10!-3!).
+
+## [Probabilidade condicional](https://www.youtube.com/watch?v=Jt-iO0VeBY4)
+
+Trata-se de conseguir calcular uma probabilidade de um evento, dado que outro evento aconteceu (normalmente tratado como evidência). para entender, devemos compreender dois conceitos:
+
+* [Eventos independentes](https://www.youtube.com/watch?v=GUdnxoeL_fA) - Quer dizer que um evento não interfere na ocorrência do outro. Ou seja, a P(B|A) = P(B), pois um não depende do outro.
+
+* [Teorema do produto](https://www.youtube.com/watch?v=UQf9Gcqus7I) - Temos que a probabilidade de P(A|B) = P(A∩B)/P(B) e se reorganizamors a funçãa, temos que P(A∩B) = P(B)*P(A|B). Caso A e B sejam independentes, logo a P(A|B) é igual a P(A). Assim, temos como teorema do produto - P(A∩B) = P(A)*P(B).
+
+## [Teorema de Bayes](https://www.youtube.com/watch?v=fYqeu1ckHv4)
+
+O Teorema de Bayes se demonstra necessão quando a gente não sabe a probabilidade de B, porém temos evidências (probabilidade *a priori*) de outro evento conhecido, relacionado com B e sabemos a probabilidade condicional de cada ocorreência em relação a B. Logo podemos dizer que: P(B) = ƩP(A\[i\])*P(B|A\[i\]), no qual o índice é varia de 1 a *n*, cobrindo todo o espaço amostral. 
+
 #Exercícios
 
 [Estatística](http://www.est.unb.br/index.php?option=com_content&view=article&id=134%3Aexercicios-gabaritos-e-textos-estatistica&catid=21%3Adisciplinas&Itemid=53) (até a lista 4 e na 4 têm exercícios de probabilidade).
 
 [Probabilidade](http://www.solar.unifei.edu.br/pdf/pre401-mmo01/GAB_L05_PRE401-MMO-01.pdf) e [arquivos complementares](http://www.solar.unifei.edu.br/pre401-mmo01_2011.html) (lista 5).
+
+[Teorema der Bayes](http://www.ime.unicamp.br/~veronica/Coordenadas1s/aula3pr.pdf) ou [aqui](https://drive.google.com/open?id=0B_GxpPdQDj4pRXlNaDEyUXc1Ykk)
 
 # Referências
 
@@ -93,3 +115,5 @@ E temos alguns [axiomas](https://pt.wikipedia.org/wiki/Probabilidade_de_Axiomas)
 \[4\] [Probabilidade](https://pt.wikipedia.org/wiki/Probabilidade)
 
 \[5\] [Axiomas](https://pt.wikipedia.org/wiki/Probabilidade_de_Axiomas)
+
+\[6\] [Teoream de Bayes](https://www.youtube.com/watch?v=6HCJn4I8FF4)
