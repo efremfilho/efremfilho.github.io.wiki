@@ -94,7 +94,7 @@ Trata-se de conseguir calcular uma probabilidade de um evento, dado que outro ev
 
 ## [Teorema de Bayes](https://www.youtube.com/watch?v=fYqeu1ckHv4)
 
-O Teorema de Bayes se demonstra necessão quando a gente não sabe a probabilidade de B, porém temos evidências (probabilidade *a priori*) de outro evento conhecido, relacionado com B e sabemos a probabilidade condicional de cada ocorreência em relação a B. Logo podemos dizer que: P(B) = ƩP(A\[i\])*P(B|A\[i\]), no qual o índice é varia de 1 a *n*, cobrindo todo o espaço amostral. 
+O Teorema de Bayes se demonstra necessão quando a gente não sabe a probabilidade de B, porém temos evidências (probabilidade *a priori*) de outro evento conhecido, relacionado com B e sabemos a probabilidade condicional de cada ocorreência em relação a B. Logo podemos dizer que: P(B) = ƩP(A\[*i*\])\*P(B|A\[*i*\]), no qual o índice é varia de 1 a *n*, cobrindo todo o espaço amostral. 
 
 #Exercícios
 
