@@ -90,7 +90,7 @@ Trata-se de conseguir calcular uma probabilidade de um evento, dado que outro ev
 
 * [Eventos independentes](https://www.youtube.com/watch?v=GUdnxoeL_fA) - Quer dizer que um evento não interfere na ocorrência do outro. Ou seja, a P(B|A) = P(B), pois um não depende do outro.
 
-* [Teorema do produto](https://www.youtube.com/watch?v=UQf9Gcqus7I) - Temos que a probabilidade de P(A|B) = P(A∩B)/P(B) e se reorganizamors a funçãa, temos que P(A∩B) = P(B)*P(A|B). Caso A e B sejam independentes, logo a P(A|B) é igual a P(A). Assim, temos como teorema do produto - P(A∩B) = P(A)*P(B).
+* [Teorema do produto](https://www.youtube.com/watch?v=UQf9Gcqus7I) - Temos que a probabilidade de P(A|B) = P(A∩B)/P(B) e se reorganizamors a função, temos que P(A∩B) = P(B)\*P(A|B). Caso A e B sejam independentes, logo a P(A|B) é igual a P(A). Assim, temos como teorema do produto - P(A∩B) = P(A)\*P(B).
 
 ## [Teorema de Bayes](https://www.youtube.com/watch?v=fYqeu1ckHv4)
 
@@ -98,7 +98,7 @@ O Teorema de Bayes se demonstra necessão quando a gente não sabe a probabilida
 
 #Exercícios
 
-[Estatística](http://www.est.unb.br/index.php?option=com_content&view=article&id=134%3Aexercicios-gabaritos-e-textos-estatistica&catid=21%3Adisciplinas&Itemid=53) (até a lista 4 e na 4 têm exercícios de probabilidade).
+[Estatística](http://www.est.unb.br/index.php?option=com_content&view=article&id=134%3Aexercicios-gabaritos-e-textos-estatistica&catid=21%3Adisciplinas&Itemid=53) (até a lista 4 e nesta têm exercícios de probabilidade).
 
 [Probabilidade](http://www.solar.unifei.edu.br/pdf/pre401-mmo01/GAB_L05_PRE401-MMO-01.pdf) e [arquivos complementares](http://www.solar.unifei.edu.br/pre401-mmo01_2011.html) (lista 5).
 
