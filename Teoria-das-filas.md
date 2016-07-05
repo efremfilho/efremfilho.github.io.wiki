@@ -20,9 +20,9 @@ Para entender a teoria das filas, precisa-se entender o alguns conceitos de prob
 
 Com isso, temos que a **função de probabilidade** é F(x) = P\[X=x\]. E se quisermos a **função de probabilidade acumuluda**, P\[X<=x\].  
 
-
-
 ## Processo Estocático
+
+
 
 # Conceitos básicos
 
@@ -34,10 +34,12 @@ Com isso, temos que a **função de probabilidade** é F(x) = P\[X=x\]. E se qui
 
 # Referências
 
-\[1\] [Teoria das filas- vídeo](https://www.youtube.com/watch?v=ybZe4spMFfk)
+\[1\] [Distribuição de probabilidades](http://www.cin.ufpe.br/~rmcrs/ESAP/arquivos/cap0304VA.pdf)
 
-\[2\] [Apresentação Teoria das filas](http://www.lee.eng.uerj.br/~gil/filas/Filas.pdf)
+\[2\] [Teoria das filas- vídeo](https://www.youtube.com/watch?v=ybZe4spMFfk)
 
-\[3\] [Introdução a Teoria das filas - Coloqui SBM](http://www.sbm.org.br/docs/coloquios/CO-2.06.pdf)
+\[3\] [Apresentação Teoria das filas](http://www.lee.eng.uerj.br/~gil/filas/Filas.pdf)
 
-\[4\] [M/M/1](https://www.youtube.com/watch?v=9XxTMe5iHwo)
+\[4\] [Introdução a Teoria das filas - Coloqui SBM](http://www.sbm.org.br/docs/coloquios/CO-2.06.pdf)
+
+\[5\] [M/M/1](https://www.youtube.com/watch?v=9XxTMe5iHwo)
