@@ -24,11 +24,17 @@ Com isso, temos que a **função de probabilidade** é F(x) = P\[X=x\]. E se qui
 
 > Processo estocástico é uma coleção de variáveis aleatórias que, em geral, são utilizadas  para estudar a evolução de fenômenos (ou sistemas) que são observados ao longo do tempo. Assim, ao invés de descrevermos o sistema através de equações determinísticas (como, equações diferenciais ordinárias), que dado uma condição inicial, conhecemos toda a evolução do sistema, vamos utilizar processos estocásticos, para o qual, dado uma condição inicial, ainda temos diversas trajetórias possíveis para a evolução do sistema. [Portal Action](http://www.portalaction.com.br/processo-estocastico)
 
-# Conceitos básicos
+# Conceitos básicos e Processos de chegada e atendimento
 
 [Elementos de uma fila](https://drive.google.com/open?id=0B_GxpPdQDj4pMXFzMTdsTGZjODA)
 
-# Processos de chegada e atendimento
+## Processo de Poisson
+
+> A distribuição de Poisson aparece em vários problemas físicos, com a seguinte formulação: considerando uma data inicial (t = 0), seja N(t) o número de eventos que ocorrem até uma certa data t. Por exemplo, N(t) pode ser um modelo para o número de impactos de asteróides maiores que um certo tamanho desde uma certa data de referência...Uma aproximação que pode ser considerada é que a probabilidade de acontecer um evento em qualquer intervalo não depende (no sentido de independência estatística) da probabilidade de acontecer em qualquer outro intervalo disjunto.[Wikipeida](https://pt.wikipedia.org/wiki/Distribui%C3%A7%C3%A3o_de_Poisson#Processo_de_Poisson)
+
+## Distribuição Exponencial (Negativa)
+
+> O processo de Poisson está relacionado a ritmos, já a **distribuição exponencial negativa** está relacionada a intervalos. Logo, quando uma acontece, a outra acontece e há uma relação direta entre elas para o processo de chegadas.
 
 # Modelos de fila
 
@@ -43,5 +49,9 @@ Com isso, temos que a **função de probabilidade** é F(x) = P\[X=x\]. E se qui
 \[3\] [Apresentação Teoria das filas](http://www.lee.eng.uerj.br/~gil/filas/Filas.pdf)
 
 \[4\] [Introdução a Teoria das filas - Coloqui SBM](http://www.sbm.org.br/docs/coloquios/CO-2.06.pdf)
+
+\[5\] [Processo de Poisson](https://pt.khanacademy.org/math/probability/random-variables-topic/poisson-process/v/poisson-process-1)
+
+
 
 \[5\] [M/M/1](https://www.youtube.com/watch?v=9XxTMe5iHwo)
