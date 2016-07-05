@@ -26,7 +26,7 @@ Com isso, temos que a **função de probabilidade** é F(x) = P\[X=x\]. E se qui
 
 # Conceitos básicos
 
-![Elementos de uma fila](http%3A%2F%2Fs3.amazonaws.com%2Fmagoo%2FABAAAf4PUAJ-0.jpg&psig=AFQjCNF26Tms7e5fOA2bfrh4YRsdUcWrwg&ust=1467840339554260)
+![Elementos de uma fila](http://s3.amazonaws.com/magoo/ABAAAf4PUAJ-0.jpg)
 
 # Processos de chegada e atendimento
 
