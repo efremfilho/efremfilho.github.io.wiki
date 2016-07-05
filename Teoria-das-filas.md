@@ -34,7 +34,7 @@ Com isso, temos que a **função de probabilidade** é F(x) = P\[X=x\]. E se qui
 
 ## Distribuição Exponencial (Negativa)
 
-> O processo de Poisson está relacionado a ritmos, já a **distribuição exponencial negativa** está relacionada a intervalos. Logo, quando uma acontece, a outra acontece e há uma relação direta entre elas para o processo de chegadas.
+O processo de Poisson está relacionado a ritmos, já a **distribuição exponencial negativa** está relacionada a intervalos. Logo, quando uma acontece, a outra acontece e há uma relação direta entre elas para o processo de chegadas.
 
 # Modelos de fila
 
