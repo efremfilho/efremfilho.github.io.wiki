@@ -6,4 +6,4 @@ Aglomerado de conteúdos relevantes para mim.
 
 ### [Estatística e Probabilidade](https://github.com/efremfilho/efremfilho.github.io/wiki/Estat%C3%ADstica-e-Probabilidade)
 
-### [Teoria das Filas]()
+### [Teoria das Filas](https://github.com/efremfilho/efremfilho.github.io/wiki/Teoria-das-filas)
