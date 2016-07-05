@@ -10,7 +10,20 @@
 
 # Mas antes... é importante entender
 
+Para entender a teoria das filas, precisa-se entender o alguns conceitos de probabilidade não apresentados [anteriormente](https://github.com/efremfilho/efremfilho.github.io/wiki/Estatística-e-Probabilidade).
+
 ## Variável Aleatória
+
+> Uma variável aleatória é uma variável quantitativa, cujo resultado (valor) depende de fatores aleatórios.
+
+Matematicamente, variável aleatória é uma função que associa elementos de um espaço amostral a valores numéricos, ou seja,
+
+                               
+  
+    
+    {\displaystyle X:\Omega \to \mathbb {R} }
+  
+{\displaystyle X:\Omega \to \mathbb {R} }.
 
 ## Função Distribuição de Probabilidade
 
