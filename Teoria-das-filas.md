@@ -26,6 +26,10 @@ Para entender a teoria das filas, precisa-se entender o alguns conceitos de prob
 
 # Processos de chegada e atendimento
 
+# Modelos de fila
+
+* to be continued...*
+
 # Referências
 
 \[1\] [Teoria das filas- vídeo](https://www.youtube.com/watch?v=ybZe4spMFfk)
