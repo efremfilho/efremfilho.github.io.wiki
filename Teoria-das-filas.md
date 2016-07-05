@@ -22,9 +22,11 @@ Com isso, temos que a **função de probabilidade** é F(x) = P\[X=x\]. E se qui
 
 ## Processo Estocático
 
-
+> Processo estocástico é uma coleção de variáveis aleatórias que, em geral, são utilizadas  para estudar a evolução de fenômenos (ou sistemas) que são observados ao longo do tempo. Assim, ao invés de descrevermos o sistema através de equações determinísticas (como, equações diferenciais ordinárias), que dado uma condição inicial, conhecemos toda a evolução do sistema, vamos utilizar processos estocásticos, para o qual, dado uma condição inicial, ainda temos diversas trajetórias possíveis para a evolução do sistema. [Portal Action](http://www.portalaction.com.br/processo-estocastico)
 
 # Conceitos básicos
+
+![Elementos de uma fila](http%3A%2F%2Fs3.amazonaws.com%2Fmagoo%2FABAAAf4PUAJ-0.jpg&psig=AFQjCNF26Tms7e5fOA2bfrh4YRsdUcWrwg&ust=1467840339554260)
 
 # Processos de chegada e atendimento
 
