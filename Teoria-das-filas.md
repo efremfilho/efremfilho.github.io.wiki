@@ -6,7 +6,9 @@
 
 ## Mas antes... é importante entender
 
-## Como modelar filas
+## Conceitos básicos
+
+## Processos de chegada e atendimento
 
 # Referências
 
