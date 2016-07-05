@@ -1,7 +1,12 @@
-# O que é uma fila?
+# Definição
 
-# A a teoria das filas?
+## O que é uma fila?
 
+## E a teoria das filas?
+
+## Mas antes... é importante entender
+
+## Como modelar filas
 
 # Referências
 
