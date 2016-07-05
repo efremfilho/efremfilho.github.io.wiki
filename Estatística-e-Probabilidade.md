@@ -102,7 +102,7 @@ O Teorema de Bayes se demonstra necessão quando a gente não sabe a probabilida
 
 [Probabilidade](http://www.solar.unifei.edu.br/pdf/pre401-mmo01/GAB_L05_PRE401-MMO-01.pdf) e [arquivos complementares](http://www.solar.unifei.edu.br/pre401-mmo01_2011.html) (lista 5).
 
-[Teorema der Bayes](http://www.ime.unicamp.br/~veronica/Coordenadas1s/aula3pr.pdf) ou [aqui](https://drive.google.com/open?id=0B_GxpPdQDj4pRXlNaDEyUXc1Ykk)
+[Teorema der Bayes](http://www.ime.unicamp.br/~veronica/Coordenadas1s/aula3pr.pdf) ou [aqui](https://drive.google.com/open?id=0B_GxpPdQDj4pRXlNaDEyUXc1Ykk) e o complemento para o exemplo 3, está [aqui](http://www.ime.unicamp.br/~veronica/Coordenadas1s/aula1pr.pdf) no slide 10 em diante
 
 # Referências
 
