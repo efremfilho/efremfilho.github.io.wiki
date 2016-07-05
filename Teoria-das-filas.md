@@ -2,13 +2,23 @@
 
 ## O que é uma fila?
 
+> A fila é uma forma de pessoas organizarem-se na espera de algum serviço ou bem. Numa fila, o primeiro a chegar é o primeiro a ser atendido. [Wikpedia](https://pt.wikipedia.org/wiki/Fila)
+
 ## E a teoria das filas?
 
-## Mas antes... é importante entender
+> A teoria da filas é um ramo da probabilidade que estuda a formação de filas, através de análises matemáticas precisas e propriedades mensuráveis das filas. Ela provê modelos para demonstrar previamente o comportamento de um sistema que ofereça serviços cuja demanda cresce aleatoriamente, tornando possível dimensioná-lo de forma a satisfazer os clientes e ser viável economicamente para o provedor do serviço, evitando desperdícios e gargalos. [Wikipedia](https://pt.wikipedia.org/wiki/Teoria_das_filas) 
 
-## Conceitos básicos
+# Mas antes... é importante entender
 
-## Processos de chegada e atendimento
+## Variável Aleatória
+
+## Função Distribuição de Probabilidade
+
+## Processo Estocático
+
+# Conceitos básicos
+
+# Processos de chegada e atendimento
 
 # Referências
 
