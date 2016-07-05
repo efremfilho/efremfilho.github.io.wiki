@@ -16,7 +16,7 @@ Para entender a teoria das filas, precisa-se entender o alguns conceitos de prob
 
 > Uma variável aleatória é uma variável quantitativa, cujo resultado (valor) depende de fatores aleatórios. Matematicamente, variável aleatória é uma função que associa elementos de um espaço amostral a valores numéricos, ou seja, *X*:Ω->**R**...Ainda em termos formais, podemos conceituar Variável aleatória como uma função que associa a todo evento pertencente a uma partição do espaço amostral Ω um único número real [Wikipédia](https://pt.wikipedia.org/wiki/Vari%C3%A1vel_aleat%C3%B3ria)
 
-![Variável Aleatória](https://pt.wikipedia.org/wiki/Ficheiro:Exemplofuncao.png)
+![Variável Aleatória](https://upload.wikimedia.org/wikipedia/commons/b/b9/Exemplofuncao.png)
 
 ## Função Distribuição de Probabilidade
 
