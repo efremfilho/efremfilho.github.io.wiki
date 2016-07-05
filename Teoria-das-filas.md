@@ -18,7 +18,9 @@ Para entender a teoria das filas, precisa-se entender o alguns conceitos de prob
 
 ![Variável Aleatória](https://upload.wikimedia.org/wikipedia/commons/b/b9/Exemplofuncao.png)
 
-## Função Distribuição de Probabilidade
+Com isso, temos que a **função de probabilidade** é F(x) = P\[X=x\]. E se quisermos a **função de probabilidade acumuluda**, P\[X<=x\].  
+
+
 
 ## Processo Estocático
 
@@ -28,7 +30,7 @@ Para entender a teoria das filas, precisa-se entender o alguns conceitos de prob
 
 # Modelos de fila
 
-* to be continued...*
+*to be continued...*
 
 # Referências
 
