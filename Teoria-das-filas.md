@@ -54,4 +54,4 @@ O processo de Poisson está relacionado a ritmos, já a **distribuição exponen
 
 
 
-\[5\] [M/M/1](https://www.youtube.com/watch?v=9XxTMe5iHwo)
+\[6\] [M/M/1](https://www.youtube.com/watch?v=9XxTMe5iHwo)
