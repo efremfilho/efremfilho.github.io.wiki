@@ -2,7 +2,7 @@
 
 ## O que é uma fila?
 
-> A fila é uma forma de pessoas organizarem-se na espera de algum serviço ou bem. Numa fila, o primeiro a chegar é o primeiro a ser atendido. [Wikpedia](https://pt.wikipedia.org/wiki/Fila)
+> A fila é uma forma de pessoas organizarem-se na espera de algum serviço ou bem. Numa fila, o primeiro a chegar é o primeiro a ser atendido. [Wikipedia](https://pt.wikipedia.org/wiki/Fila)
 
 ## E a teoria das filas?
 
