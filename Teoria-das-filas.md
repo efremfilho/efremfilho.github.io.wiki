@@ -44,8 +44,9 @@ Trata-se do processo de quando a população se transforma em cliente e possui d
 
 ## Processo de atendimento
 
-Trata-se do processo de quando os clientes são atendidos (processados) e saem do sistema e possui 
+Trata-se do processo de quando os clientes são atendidos (processados) e saem do sistema e possui três medidas e uma FDP:
 
+* número de servidores no sistema
 * taxa média de atendimento
 * tempo médio de atendimento
 * distribuição de probabilidade a qual o atendimento está sujeito
