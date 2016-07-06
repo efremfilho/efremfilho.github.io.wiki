@@ -38,7 +38,12 @@ O processo de Poisson está relacionado a ritmos, já a **distribuição exponen
 
 # Modelos de fila
 
+Vamos estudar alguns modelos de filas, uma apresentação mais extensa pode ser encontrada [aqui](http://www.deinf.ufma.br/~mario/grad/filas/TeoriaFilas_Cajado.pdf)
+* M/M/1
 
+* M/M/c
+
+* Erlang
 
 # Execícios
 
