@@ -28,6 +28,28 @@ Com isso, temos que a **função de probabilidade** é F(x) = P\[X=x\]. E se qui
 
 [Elementos de uma fila](https://drive.google.com/open?id=0B_GxpPdQDj4pMXFzMTdsTGZjODA)
 
+* População - Toda a população de prováveis clientes
+* Clientes - Entidades dentro do sistema (de fila)
+* Fila - Formado pelos Clientes que estão no sistema, mas não estão em atendimento
+* Atendimento - Quando o cliente está sendo atendido pelo servidor
+* Servidor - Entidade que processa o cliente e o retira do sistema após o atendimento
+
+## Processo de chegada
+
+Trata-se do processo de quando a população se transforma em cliente e possui duas medidas e uma FDP:
+
+* taxa média de chegada
+* tempo médio entre as chegadas
+* distribuição de probabilidade a qual essas chegadas está sujeita
+
+## Processo de atendimento
+
+Trata-se do processo de quando os clientes são atendidos (processados) e saem do sistema e possui 
+
+* taxa média de atendimento
+* tempo médio de atendimento
+* distribuição de probabilidade a qual o atendimento está sujeito
+
 ## Processo de Poisson
 
 > A distribuição de Poisson aparece em vários problemas físicos, com a seguinte formulação: considerando uma data inicial (t = 0), seja N(t) o número de eventos que ocorrem até uma certa data t. Por exemplo, N(t) pode ser um modelo para o número de impactos de asteróides maiores que um certo tamanho desde uma certa data de referência...Uma aproximação que pode ser considerada é que a probabilidade de acontecer um evento em qualquer intervalo não depende (no sentido de independência estatística) da probabilidade de acontecer em qualquer outro intervalo disjunto.[Wikipeida](https://pt.wikipedia.org/wiki/Distribui%C3%A7%C3%A3o_de_Poisson#Processo_de_Poisson)
@@ -35,6 +57,11 @@ Com isso, temos que a **função de probabilidade** é F(x) = P\[X=x\]. E se qui
 ## Distribuição Exponencial (Negativa)
 
 O processo de Poisson está relacionado a ritmos, já a **distribuição exponencial negativa** está relacionada a intervalos. Logo, quando uma acontece, a outra acontece e há uma relação direta entre elas para o processo de chegadas.
+
+## Conceitos básicos (*continuação*)
+
+* Balanceamento - TA < TC
+* 
 
 # Modelos de fila
 
