@@ -38,7 +38,7 @@ Com isso, temos que a **função de probabilidade** é F(x) = P\[X=x\]. E se qui
 
 Trata-se do processo de quando a população se transforma em cliente e possui duas medidas e uma FDP:
 
-* taxa média de chegada
+* taxa média de chegada (ƛ)
 * tempo médio entre as chegadas
 * distribuição de probabilidade a qual essas chegadas está sujeita
 
@@ -47,7 +47,7 @@ Trata-se do processo de quando a população se transforma em cliente e possui d
 Trata-se do processo de quando os clientes são atendidos (processados) e saem do sistema e possui três medidas e uma FDP:
 
 * número de servidores no sistema
-* taxa média de atendimento
+* ritmo médio de atendimento (µ)
 * tempo médio de atendimento
 * distribuição de probabilidade a qual o atendimento está sujeito
 
@@ -61,8 +61,8 @@ O processo de Poisson está relacionado a ritmos, já a **distribuição exponen
 
 ## Conceitos básicos (*continuação*)
 
-* Balanceamento - TA < TC
-* 
+* Balanceamento -  µ < ƛ
+* Taxa de utilização (do servidor) = *p* = ƛ / (*c* \* µ) 
 
 # Modelos de fila
 
