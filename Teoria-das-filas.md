@@ -62,7 +62,10 @@ O processo de Poisson está relacionado a ritmos, já a **distribuição exponen
 ## Conceitos básicos (*continuação*)
 
 * Balanceamento -  µ < ƛ
-* Taxa de utilização (do servidor) = *p* = ƛ / (*c* \* µ) 
+* Taxa de utilização (do servidor) = *p* = ƛ / (*c* \* µ) , onde *c* é a quantidade de servidor(es)
+* 
+
+Um resumo pode ser encontrado [aqui](https://drive.google.com/open?id=0B_GxpPdQDj4pR25zVHhCQllPeXM)
 
 # Modelos de fila
 
