@@ -38,7 +38,13 @@ O processo de Poisson está relacionado a ritmos, já a **distribuição exponen
 
 # Modelos de fila
 
-*to be continued...*
+
+
+# Execícios
+
+* [Primeira explicação](https://www.youtube.com/watch?v=9XxTMe5iHwo)
+
+* [Exercícios](http://www.pucrs.br/famat/viali/graduacao/producao/po_2/material/exercicios/filas/exercicios_filas.htm)
 
 # Referências
 
@@ -51,7 +57,5 @@ O processo de Poisson está relacionado a ritmos, já a **distribuição exponen
 \[4\] [Introdução a Teoria das filas - Coloqui SBM](http://www.sbm.org.br/docs/coloquios/CO-2.06.pdf)
 
 \[5\] [Processo de Poisson](https://pt.khanacademy.org/math/probability/random-variables-topic/poisson-process/v/poisson-process-1)
-
-
 
 \[6\] [M/M/1](https://www.youtube.com/watch?v=9XxTMe5iHwo)
