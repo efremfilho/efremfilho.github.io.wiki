@@ -63,13 +63,22 @@ O processo de Poisson está relacionado a ritmos, já a **distribuição exponen
 
 * Balanceamento -  µ < ƛ
 * Taxa de utilização (do servidor) = *p* = ƛ / (*c* \* µ) , onde *c* é a quantidade de servidor(es)
-* 
+* Ciclo - População / ƛ
 
 Um resumo pode ser encontrado [aqui](https://drive.google.com/open?id=0B_GxpPdQDj4pR25zVHhCQllPeXM)
 
 # Modelos de fila
 
-Vamos estudar alguns modelos de filas, uma apresentação mais extensa pode ser encontrada [aqui](http://www.deinf.ufma.br/~mario/grad/filas/TeoriaFilas_Cajado.pdf)
+Vamos estudar alguns modelos de filas, uma apresentação mais extensa pode ser encontrada [aqui](http://www.deinf.ufma.br/~mario/grad/filas/TeoriaFilas_Cajado.pdf). Para isso é importante entender a notação de Kendall:
+> As seis características apresentadas acima descrevem um sistema de filas. Para simplificar, utiliza-se a notação de Kendall, proposta em 1953, composta por uma série de símbolos da seguinte forma: **A/S/m/K/N/Q**, em que:
+
+> A: Distribuição dos tempos entre as chegadas (Processo de chegada)
+> S: Distribuição dos tempos de serviço
+> m: Número de servidores
+> K: Capacidade do sistema
+> N: Tamanho da população
+> Q: Disciplina de atendimento
+
 * M/M/1
 
 * M/M/c
