@@ -82,7 +82,7 @@ As vezes, em sistemas mais complexos,é difícil contar as possibilidades de res
 
 * Combinação - Não importa a ordem, mas a quantidade de elementos e as possíveis combinações. Exemplo, 10 pessoas para 3 vagas -> 10!/(3!(10-3)!).
 
-*Arranjo - Importa a ordem, a quantidade de elementos e as possíveis combinações. Exemplo, 10 pessoas para três cargos: presidente, vice-presidente e secretário geral -> 10!/(10!-3!).
+* Arranjo - Importa a ordem, a quantidade de elementos e as possíveis combinações. Exemplo, 10 pessoas para três cargos: presidente, vice-presidente e secretário geral -> 10!/(10!-3!).
 
 ## [Probabilidade condicional](https://www.youtube.com/watch?v=Jt-iO0VeBY4)
 
