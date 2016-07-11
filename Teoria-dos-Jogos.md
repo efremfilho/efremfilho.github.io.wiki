@@ -12,13 +12,14 @@ Como todos os modelos matemáticos para soluções de problemas, parte-se de um 
 
 * Agentes - Indivíduos, Organizações e qualquer entidade com capacidade de decisão a qual afetará os demais agentes no sistema.
 
-* Racionalidade - Supõe-se que os agentes se comportaram racionalmente, o que quer dizer que aplicarão as melhores decisões para os seus objetivos, ou seja, sem decisões impulsivas e imprevisíveis (pelo menos para o próprio agente). Outra forma de ver é os agentes são coerentes entre os seus meios e os fins (para alcançar o seu objetivo). 
+* Racionalidade - Supõe-se que os agentes se comportaram racionalmente, o que quer dizer que aplicarão as melhores decisões para os seus objetivos, ou seja, sem decisões impulsivas e imprevisíveis (pelo menos para o próprio agente). Outra forma de ver é os agentes são coerentes entre os seus meios e os fins (para alcançar o seu objetivo). É importante conhecer as heurísticas  apresentadas por [Herbert Gintis](https://en.wikipedia.org/wiki/Herbert_Gintis) para um **agente racional**:
+    - rer
 
 * Comportamento estratégico - comportamento definido e seguido anteriormente a sequência de ações (e decisões).
 
 * Tipo de jogos - universo de jogos - (jogos de azar + jogos de habilidades). Exemplos: Montadora de automóveis decidindo sobre preço de um novo carro; Um país membro da OPEP decidindo se aceita ou não o direcionamento dado pela OPEP; e uma empresa petroquímica decidindo se abre ou não uma fábrica em um local onde há competidores e ela ainda não possui presença.
 
-* 
+* Dados sobre o jogo - Os jogadores (agentes) e as estratégias de interação são conhecidos.
 
 # O que é teoria dos jogos?
 
