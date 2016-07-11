@@ -6,6 +6,18 @@ Como todos os modelos matemáticos para soluções de problemas, parte-se de um 
 
 * Quantidade de iterações de escolhas - Alguns jogos há apenas uma interação (entre os agentes e que precisam tomar uma decisão). Em outros casos há mais de uma no tempo, como também há decisões estruturadas e que ocorrem em fases bem definidas e até mesmo onde um agente detem mais informações sobre as decisões dos outro agentes.
 
+* Modelo formal - É necessário seguir um modelo formal com etapas e técnicas bem defindas para se usar a Teoria dos Jogos.
+
+* Interações - Que dizer que a ação de um agente, impacta no(s) outro(s) agente(s).
+
+* Agentes - Indivíduos, Organizações e qualquer entidade com capacidade de decisão a qual afetará os demais agentes no sistema.
+
+* Racionalidade - Supõe-se que os agentes se comportaram racionalmente, o que quer dizer que aplicarão as melhores decisões para os seus objetivos, ou seja, sem decisões impulsivas e imprevisíveis (pelo menos para o próprio agente). Outra forma de ver é os agentes são coerentes entre os seus meios e os fins (para alcançar o seu objetivo). 
+
+* Comportamento estratégico - comportamento definido e seguido anteriormente a sequência de ações (e decisões).
+
+* Tipo de jogos - universo de jogos - (jogos de azar + jogos de habilidades). Exemplos: Montadora de automóveis decidindo sobre preço de um novo carro; Um país membro da OPEP decidindo se aceita ou não o direcionamento dado pela OPEP; e uma empresa petroquímica decidindo se abre ou não uma fábrica em um local onde há competidores e ela ainda não possui presença.
+
 * 
 
 # O que é teoria dos jogos?
