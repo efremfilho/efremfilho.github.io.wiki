@@ -23,6 +23,8 @@ Como todos os modelos matemáticos para soluções de problemas, parte-se de um 
 
 * Dados sobre o jogo - Os jogadores (agentes) e as estratégias de interação são conhecidos.
 
+* Relação de preferência - Há a necessidade de se ter uma relação entre as opções e estas **não precisam estar na mesma dimensão**. Diferentemente de uma relação matemática com números reais, aqui se tem uma preferência, ≿ (ao menos tão bom quanto), ≻ (preferência estrita), ~ (relação de indiferença).
+
 # O que é teoria dos jogos?
 
 Defindas as premissas, temos que a Teoria dos Jogos auxlia a compreende *teoricamente* o processo de decisão de agentes que interagem, a partir de uma lógica da situação na qual se tem a percepção de uma interação. Outra forma de ver, é que a Teoria dos Jogos permite, através da exploração da interação dos agentes, a análise do raciocínio estratégico, o qual pode contrariar à intuição. Sendo mais objetivo (e usando das premissas):
