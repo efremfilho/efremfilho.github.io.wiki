@@ -59,9 +59,16 @@ Definas as premissas, temos que a Teoria dos Jogos auxlia a compreende *teoricam
 
 > 	Jogos simultâneos são jogos onde ambos os jogadores movem-se simultaneamente, ou se eles não se movem simultaneamente, ao menos os jogadores desconhecem previamente as ações de seus adversários (tornando-os efetivamente simultâneos). Jogos sequenciais (ou dinâmicos) são jogos onde o próximo jogador tem conhecimento da jogada de seu antecessor. Isto não necessita ser conhecimento perfeito a cerca de cada ação do jogador antecessor; ele necessita de muito pouca informação. Por exemplo, um jogador deve saber que o jogador anterior não pode realizar uma ação em particular, enquanto ele não sabe quais das outras ações disponíveis o primeiro jogador ira realmente realizar.
 
-> A diferença entre jogos simultâneos e sequenciais é capturada nas diferentes representações discutidas acima. Forma normal é usada para representar jogos simultâneos, e a forma extensiva é usada para representar jogos sequenciais.
+> A diferença entre jogos simultâneos e sequenciais é capturada nas diferentes representações discutidas acima. Forma normal é usada para representar jogos simultâneos, e a forma extensiva é usada para representar jogos sequenciais. [Wikipedia](https://pt.wikipedia.org/wiki/Teoria_dos_jogos#Simult.C3.A2neos_e_sequencial)
 
 ## Informação perfeita e informação imperfeita
 
+> Um importante subconjunto dos jogos sequenciais consiste dos jogos de informação perfeita. Um jogo é de informação perfeita se todos os jogadores conhecem os movimentos prévios feitos por todos os outros jogadores. Portanto, somente jogos sequenciais podem ser jogos de informação perfeita, uma vez que nos jogos simultâneos nenhum jogador conhece a ação do outro. A maioria dos jogos estudados na teoria dos jogos são de informação imperfeita, embora alguns jogos interessantes sejam de informação perfeita, incluindo o jogo centipede. Muitos dos jogos populares são jogos de informação perfeita incluindo xadrez, go e mancala.
+
+> Informação perfeita é frequentemente confundida com informação completa, que é um conceito similar. Informação completa requer que cada jogador conheça as estratégias e pagamentos dos outros jogadores, mas não necessariamente suas ações. [Wikipedia](https://pt.wikipedia.org/wiki/Teoria_dos_jogos#Informa.C3.A7.C3.A3o_perfeita_e_informa.C3.A7.C3.A3o_imperfeita)
+
 ## Jogos infinitamente longos
 
+> Por razões óbvias, jogos como estudados por economista e jogadores no mundo real geralmente terminam em um número finito de movimentos. Matemáticos puros não estão restritos a isto, e na teoria de conjuntos em particular estudam jogos que se prolongam por um número infinito de movimentos, com os vencedores (ou prêmios) não são conhecidos até após todos estes movimentos tenham sido completados.
+
+> O foco da atenção é usualmente não tanto qual o melhor caminho para o jogador em tal jogo, mas simplesmente se um ou outro jogador tem uma estratégia vencedora. (Isto pode ser provado, usando o axioma da escolha, que há jogos— mesmo com informação perfeita, e onde as únicas saídas são vencedor ou perdedor— para o qual nenhum jogador tem uma estratégia vencedora.) A existências de tais estratégias, para jogos projetados especificamente para este fim, tem consequências importantes na teoria descritiva dos conjuntos. [Wikipedia](https://pt.wikipedia.org/wiki/Teoria_dos_jogos#Jogos_infinitamente_longos)
