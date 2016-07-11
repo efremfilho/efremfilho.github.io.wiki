@@ -23,7 +23,9 @@ Como todos os modelos matemáticos para soluções de problemas, parte-se de um 
 
 * Dados sobre o jogo - Os jogadores (agentes) e as estratégias de interação são conhecidos.
 
-* Relação de preferência - Há a necessidade de se ter uma relação entre as opções e estas **não precisam estar na mesma dimensão**. Diferentemente de uma relação matemática com números reais, aqui se tem uma preferência, ≿ (ao menos tão bom quanto), ≻ (preferência estrita), ~ (relação de indiferença).
+* Relação de preferência - Há a necessidade de se ter uma relação entre as opções e estas **não precisam estar na mesma dimensão**. Diferentemente de uma relação matemática com números reais, aqui se tem uma preferência, ≿ (ao menos tão bom quanto), ≻ (preferência estrita), ~ (relação de indiferença). Além disso, a racionalidade exige que:
+    - As relações dentro de um conjuto de escolhas possíveis seja **completa**, ou seja, sabe-se a relação de preferência entre qualquer um das opções; e
+    - As relações são **transitivas**, ou seja, *x*≿*y* e *y*≿*z*, logo *x*≿*z*, pois não se permite irracionalidade.
 
 # O que é teoria dos jogos?
 
