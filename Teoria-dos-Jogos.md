@@ -15,7 +15,11 @@ Como todos os modelos matemáticos para soluções de problemas, parte-se de um 
     - Considera apenas premissas justificadas por argumentos racionais; e
     - Usa evidências empíricas com imparcialidade ao julgar afirmações sobre os fatos concretos.
 
-* Racionalidade - Supõe-se que os agentes se comportaram racionalmente, o que quer dizer que aplicarão as melhores decisões para os seus objetivos, ou seja, sem decisões impulsivas e imprevisíveis (pelo menos para o próprio agente). Outra forma de ver é os agentes são coerentes entre os seus meios e os fins (para alcançar o seu objetivo). 
+* Racionalidade - Supõe-se que os agentes se comportaram racionalmente, o que quer dizer que aplicarão as melhores decisões para os seus objetivos, ou seja, sem decisões impulsivas e imprevisíveis (pelo menos para o próprio agente). Outra forma de ver é os agentes são coerentes entre os seus meios e os fins (para alcançar o seu objetivo). [Ken Binmore](https://en.wikipedia.org/wiki/Kenneth_Binmore) apresenta algumas heurísticas para racionalidade:
+    - O jogo é relativamente simples (ou a representação da realidade modelada como jogo);
+    - Os jogadores já são acostumados com o jogo (jogaram outras vezes) e tiveram a possibilidade aprender aspossbilidades por tentativa e erro;
+    - Os incentivos para jogar bem (racionalmente) são adequados.
+
 
 * Comportamento estratégico - comportamento definido e seguido anteriormente a sequência de ações (e decisões).
 
@@ -27,7 +31,7 @@ Como todos os modelos matemáticos para soluções de problemas, parte-se de um 
     - As relações dentro de um conjuto de escolhas possíveis seja **completa**, ou seja, sabe-se a relação de preferência entre qualquer um das opções; e
     - As relações são **transitivas**, ou seja, *x*≿*y* e *y*≿*z*, logo *x*≿*z*, pois não se permite irracionalidade.
 
-* Contexto social e cultural - É necessário pressupor que o contexto sociocultural é adequado asuposição de racionalidade. Se o contexto inserido não for adequado, a analogia da Teoria dos Jogos se torna menos atraente.
+* Contexto social e cultural - É necessário pressupor que o contexto sociocultural é adequado asuposição de racionalidade. Se o contexto inserido não for adequado, a analogia da Teoria dos Jogos se torna menos atraente. Além disso, o ambiente é relativamente **estavel**, ou seja, as possibilidades não mudam com frequência.
 
 # O que é teoria dos jogos?
 
