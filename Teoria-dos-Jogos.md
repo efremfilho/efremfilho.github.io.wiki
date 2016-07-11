@@ -39,4 +39,29 @@ Definas as premissas, temos que a Teoria dos Jogos auxlia a compreende *teoricam
 
 > A Teoria dos Jogos se aplica a situações envolvendo interações entre agentes racionais, os quais se comportam estrategicamente e podem ser analisadas formalmente com os modelos e algoritmos da teoria.
 
+# Tipos de jogos
+
+## Simétricos e assimétricos
+
+> Um jogo simétrico é aquele no qual os pagamentos para os jogadores em uma estratégia particular dependem somente da estratégia escolhida, e não de quem está jogando. Se as identidades dos jogadores puderem ser trocadas sem alterar os pagamentos obtidos pela aplicação das suas estratégias, então este é um jogo simétrico. Muitos dos jogos 2×2 comumente estudados são simétricos. As representações padrões do Jogo da Galinha, do Dilema do prisioneiro, e da caça ao veado são todos jogos simétricos. Certos acadêmicos estudam variações assimétricas destes jogos, contudo, a maioria dos pagamentos deste jogos são simétricos.
+
+> Os jogos assimétricos mais comuns são jogos onde existem grupos de estratégias diferentes para cada jogador. Por exemplo, o jogo do ultimato e seu similar, o jogo do ditador tem estratégias diferentes para ambos os jogadores. É possível, contudo, para jogos que tenham estratégicas idênticas para ambos os jogadores, que ainda assim sejam assimétricos. [Wikipedia](https://pt.wikipedia.org/wiki/Teoria_dos_jogos#Sim.C3.A9tricos_e_assim.C3.A9tricos) 
+
+## Soma zero e soma diferente zero
+
+> No jogo de soma-zero o benefício total para todos os jogadores, para cada combinação de estratégias, sempre somam zero (ou falando mais informalmente, um jogador só lucra com base no prejuízo de outro). O Poker exemplifica um jogo de soma zero (ignorando possíveis vantagens da mesa), porque o vencedor recebe exatamente a soma das perdas de seus oponentes. A maioria dos jogos clássicos de tabuleiro é de soma zero, incluindo o Go e o Xadrez.
+
+> Muitos dos jogos estudados pelos pesquisadores da teoria dos jogos (incluindo o famoso Dilema do prisioneiro) são jogos de soma diferente de zero, porque algumas saídas têm resultados combinados maior ou menor que zero. Informalmente, em jogos de soma diferente de zero, o ganho de um dos jogadores não necessariamente corresponde à perda dos outros.
+
+> É possível transformar qualquer jogo em um jogo de soma zero pela adição de jogadores espúrios (frequentemente chamados de o tabuleiro), para o qual as perdas compensam o total alcançado pelos vencedores. [Wikipedia](https://pt.wikipedia.org/wiki/Teoria_dos_jogos#Soma_zero_e_soma_diferente_zero)
+
+## Simultâneos e sequencial
+
+> 	Jogos simultâneos são jogos onde ambos os jogadores movem-se simultaneamente, ou se eles não se movem simultaneamente, ao menos os jogadores desconhecem previamente as ações de seus adversários (tornando-os efetivamente simultâneos). Jogos sequenciais (ou dinâmicos) são jogos onde o próximo jogador tem conhecimento da jogada de seu antecessor. Isto não necessita ser conhecimento perfeito a cerca de cada ação do jogador antecessor; ele necessita de muito pouca informação. Por exemplo, um jogador deve saber que o jogador anterior não pode realizar uma ação em particular, enquanto ele não sabe quais das outras ações disponíveis o primeiro jogador ira realmente realizar.
+
+> A diferença entre jogos simultâneos e sequenciais é capturada nas diferentes representações discutidas acima. Forma normal é usada para representar jogos simultâneos, e a forma extensiva é usada para representar jogos sequenciais.
+
+## Informação perfeita e informação imperfeita
+
+## Jogos infinitamente longos
 
