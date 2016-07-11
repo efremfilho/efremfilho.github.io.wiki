@@ -1,8 +1,8 @@
 # Premissas para jogos
 
-Entender o conceito e a aplicaçõ da Teoria dos jogos é simples, por exemplo, aplicado ao [contexto que vivemos](http://super.abril.com.br/blogs/crash/oasodebrecht/). Como todos os modelos matemáticos para soluções de problemas, parte-se de um conjunto de premissas que determinam se abstração se faz útil ou não.
+Entender o conceito e a aplicação da Teoria dos jogos é simples, por exemplo, aplicado ao [contexto que vivemos](http://super.abril.com.br/blogs/crash/oasodebrecht/). Como todos os modelos matemáticos para soluções de problemas, parte-se de um conjunto de premissas que determinam se abstração se faz útil ou não.
 
-* Situação de interação estratégica - Os participantes reconhecem que há interdependência mútua das decisês das partes (interdependência recíproca). 
+* Situação de interação estratégica - Os participantes reconhecem que há interdependência mútua das decisões das partes (interdependência recíproca). 
 
 * Quantidade de iterações de escolhas - Alguns jogos há apenas uma interação (entre os agentes e que precisam tomar uma decisão). Em outros casos há mais de uma no tempo, como também há decisões estruturadas e que ocorrem em fases bem definidas e até mesmo onde um agente detem mais informações sobre as decisões dos outro agentes.
 
