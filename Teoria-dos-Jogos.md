@@ -82,3 +82,19 @@ Definas as premissas, temos que a Teoria dos Jogos auxlia a compreende *teoricam
 > Em resumo, o jogo do ultimato ocorre da seguinte maneira: A banca concede um prêmio a uma pessoa, o líder, que deverá dividi-lo com uma segunda pessoa, o receptor, oferecendo-lhe uma oferta. Porém se o receptor recusar essa oferta, a banca não pagará nada a nenhum dos dois.
 
 > O jogo do ditador é uma variação do jogo do ultimato.[Wikipedia](https://pt.wikipedia.org/wiki/Jogo_do_ultimato)
+
+[Exemplo](https://www.youtube.com/watch?v=YXfEv-xEWtE)
+
+## Dilema do prisioneiro
+
+> O dilema do prisioneiro é um problema da teoria dos jogos e um exemplo claro, mas atípico, de um problema de soma não nula. Neste problema, como em outros muitos, supõe-se que cada jogador, de modo independente, quer aumentar ao máximo a sua própria vantagem sem lhe importar o resultado do outro jogador.
+
+> As técnicas de análise da teoria de jogos padrão - como, por exemplo, determinar o equilíbrio de Nash - podem levar cada jogador a escolher trair o outro, mas curiosamente ambos os jogadores obteriam um resultado melhor se colaborassem. Infelizmente (para os prisioneiros), cada jogador é incentivado individualmente para defraudar o outro, mesmo após lhe ter prometido colaborar. Este é o ponto-chave do dilema.[Wikipedia](https://pt.wikipedia.org/wiki/Dilema_do_prisioneiro)
+
+[Exemplo](https://www.youtube.com/watch?v=4ByCjdOJwvw)
+
+## Equilibrio de Nash (Estratégia)
+
+> O equilíbrio de Nash representa uma situação em que, em um jogo envolvendo dois ou mais jogadores, nenhum jogador tem a ganhar mudando sua estratégia unilateralmente.
+
+> Para melhor compreender esta definição, suponha que há um jogo com n participantes. No decorrer deste jogo, cada um dos n participantes seleciona sua melhor estratégia, ou seja, aquela que lhe traz o maior benefício. Então, se cada jogador chegar à conclusão que ele não tem como melhorar sua estratégia dadas as estratégias escolhidas pelos seus n-1 adversários (estratégias dos adversários não podem ser alteradas), então as estratégias escolhidas pelos participantes deste jogo definem um "equilíbrio de Nash". [Wikipedia](https://pt.wikipedia.org/wiki/Equil%C3%ADbrio_de_Nash)
