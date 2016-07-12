@@ -72,3 +72,13 @@ Definas as premissas, temos que a Teoria dos Jogos auxlia a compreende *teoricam
 > Por razões óbvias, jogos como estudados por economista e jogadores no mundo real geralmente terminam em um número finito de movimentos. Matemáticos puros não estão restritos a isto, e na teoria de conjuntos em particular estudam jogos que se prolongam por um número infinito de movimentos, com os vencedores (ou prêmios) não são conhecidos até após todos estes movimentos tenham sido completados.
 
 > O foco da atenção é usualmente não tanto qual o melhor caminho para o jogador em tal jogo, mas simplesmente se um ou outro jogador tem uma estratégia vencedora. (Isto pode ser provado, usando o axioma da escolha, que há jogos— mesmo com informação perfeita, e onde as únicas saídas são vencedor ou perdedor— para o qual nenhum jogador tem uma estratégia vencedora.) A existências de tais estratégias, para jogos projetados especificamente para este fim, tem consequências importantes na teoria descritiva dos conjuntos. [Wikipedia](https://pt.wikipedia.org/wiki/Teoria_dos_jogos#Jogos_infinitamente_longos)
+
+# (Alguns) Jogos
+
+## O Ultimato
+
+> O jogo do ultimato (em inglês: Ultimatum game) é uma das aplicações práticas para se estudar a teoria dos jogos.
+
+> Em resumo, o jogo do ultimato ocorre da seguinte maneira: A banca concede um prêmio a uma pessoa, o líder, que deverá dividi-lo com uma segunda pessoa, o receptor, oferecendo-lhe uma oferta. Porém se o receptor recusar essa oferta, a banca não pagará nada a nenhum dos dois.
+
+> O jogo do ditador é uma variação do jogo do ultimato.[Wikipedia](https://pt.wikipedia.org/wiki/Jogo_do_ultimato)
