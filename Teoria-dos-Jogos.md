@@ -98,3 +98,5 @@ Definas as premissas, temos que a Teoria dos Jogos auxlia a compreende *teoricam
 > O equilíbrio de Nash representa uma situação em que, em um jogo envolvendo dois ou mais jogadores, nenhum jogador tem a ganhar mudando sua estratégia unilateralmente.
 
 > Para melhor compreender esta definição, suponha que há um jogo com n participantes. No decorrer deste jogo, cada um dos n participantes seleciona sua melhor estratégia, ou seja, aquela que lhe traz o maior benefício. Então, se cada jogador chegar à conclusão que ele não tem como melhorar sua estratégia dadas as estratégias escolhidas pelos seus n-1 adversários (estratégias dos adversários não podem ser alteradas), então as estratégias escolhidas pelos participantes deste jogo definem um "equilíbrio de Nash". [Wikipedia](https://pt.wikipedia.org/wiki/Equil%C3%ADbrio_de_Nash)
+
+[Exemplo](https://www.youtube.com/watch?v=IC7I2rWaLqk)
