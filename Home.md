@@ -8,4 +8,6 @@ Aglomerado de conteúdos relevantes para mim.
 
 ### [Teoria das Filas](https://github.com/efremfilho/efremfilho.github.io/wiki/Teoria-das-filas)
 
+### [Teoria dos Jogos](https://github.com/efremfilho/efremfilho.github.io/wiki/Teoria-dos-Jogos)
+
 ### [Teoria da Decisão](https://github.com/efremfilho/efremfilho.github.io/wiki/Teoria-dos-Jogos)
